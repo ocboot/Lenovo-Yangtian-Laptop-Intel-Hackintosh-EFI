@@ -1,0 +1,78 @@
+{
+  "repo": "Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo Yangtian Laptop Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Yangtian Laptop Intel (8 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo",
+    "yangtian"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/扬天 V B M S/B490",
+      "slug": "lenovo-b490-efi",
+      "title_en": "Lenovo Yangtian B490",
+      "folder": "Lenovo-Yangtian-B490",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/扬天 V B M S/M490",
+      "slug": "lenovo-m490-efi",
+      "title_en": "Lenovo Yangtian M490",
+      "folder": "Lenovo-Yangtian-M490",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/扬天 V B M S/S340-15IIL",
+      "slug": "lenovo-s340-15iil-efi",
+      "title_en": "Lenovo Yangtian S340-15IIL",
+      "folder": "Lenovo-Yangtian-S340-15IIL",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/扬天 V B M S/V110 15IKB",
+      "slug": "lenovo-v110-15ikb-efi",
+      "title_en": "Lenovo Yangtian V110 15IKB",
+      "folder": "Lenovo-Yangtian-V110-15IKB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/扬天 V B M S/V14 IIL",
+      "slug": "lenovo-v14-iil-efi",
+      "title_en": "Lenovo Yangtian V14 IIL",
+      "folder": "Lenovo-Yangtian-V14-IIL",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/扬天 V B M S/V310-14ISK",
+      "slug": "lenovo-v310-14isk-efi",
+      "title_en": "Lenovo Yangtian V310-14ISK",
+      "folder": "Lenovo-Yangtian-V310-14ISK",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/扬天 V B M S/V330-14IKB",
+      "slug": "lenovo-v330-14ikb-efi",
+      "title_en": "Lenovo Yangtian V330-14IKB",
+      "folder": "Lenovo-Yangtian-V330-14IKB",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/扬天 V B M S/V730-15IKB",
+      "slug": "lenovo-v730-15ikb-efi",
+      "title_en": "Lenovo Yangtian V730-15IKB",
+      "folder": "Lenovo-Yangtian-V730-15IKB",
+      "version": "1.0.8"
+    }
+  ]
+}
