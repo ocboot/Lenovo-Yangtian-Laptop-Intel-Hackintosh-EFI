@@ -17,14 +17,14 @@
 
 ## Supported Models
 
-- **Lenovo Yangtian B490** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-B490-EFI.7z) · [Details](https://ocboot.com/lenovo-b490-efi/)
-- **Lenovo Yangtian M490** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-M490-EFI.7z) · [Details](https://ocboot.com/lenovo-m490-efi/)
-- **Lenovo Yangtian S340-15IIL** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-S340-15IIL-EFI.7z) · [Details](https://ocboot.com/lenovo-s340-15iil-efi/)
-- **Lenovo Yangtian V110 15IKB** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V110-15IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-v110-15ikb-efi/)
-- **Lenovo Yangtian V14 IIL** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V14-IIL-EFI.7z) · [Details](https://ocboot.com/lenovo-v14-iil-efi/)
-- **Lenovo Yangtian V310-14ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V310-14ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-v310-14isk-efi/)
-- **Lenovo Yangtian V330-14IKB** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V330-14IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-v330-14ikb-efi/)
-- **Lenovo Yangtian V730-15IKB** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V730-15IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-v730-15ikb-efi/)
+- **Lenovo Yangtian B490** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-B490-EFI.7z) · [Details](https://ocboot.com/lenovo-b490-hackintosh-efi/)
+- **Lenovo Yangtian M490** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-M490-EFI.7z) · [Details](https://ocboot.com/lenovo-m490-hackintosh-efi/)
+- **Lenovo Yangtian S340-15IIL** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-S340-15IIL-EFI.7z) · [Details](https://ocboot.com/lenovo-s340-15iil-hackintosh-efi/)
+- **Lenovo Yangtian V110 15IKB** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V110-15IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-v110-15ikb-hackintosh-efi/)
+- **Lenovo Yangtian V14 IIL** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V14-IIL-EFI.7z) · [Details](https://ocboot.com/lenovo-v14-iil-hackintosh-efi/)
+- **Lenovo Yangtian V310-14ISK** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V310-14ISK-EFI.7z) · [Details](https://ocboot.com/lenovo-v310-14isk-hackintosh-efi/)
+- **Lenovo Yangtian V330-14IKB** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V330-14IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-v330-14ikb-hackintosh-efi/)
+- **Lenovo Yangtian V730-15IKB** — [EFI Download](https://github.com/ocboot/Lenovo-Yangtian-Laptop-Intel-Hackintosh-EFI/releases/download/latest/Lenovo-Yangtian-V730-15IKB-EFI.7z) · [Details](https://ocboot.com/lenovo-v730-15ikb-hackintosh-efi/)
 
 ## Installation Guide
 
